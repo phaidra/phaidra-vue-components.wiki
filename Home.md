@@ -1,1 +1,3 @@
-Welcome to the phaidra-vue-components wiki!
+[[example.html]] - example usage
+
+[[phaidra ui.js]] - example config file
