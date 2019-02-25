@@ -1,1 +1,1 @@
-[[example.html]] - example usage
+[[example.html]] - example integration
