@@ -1,3 +1,4 @@
+```js
 export default {
   defaultinstance: 'phaidra-sandbox.univie.ac.at',
   instances: {
@@ -21,3 +22,4 @@ export default {
     }
   }
 }
+```
