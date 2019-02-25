@@ -100,7 +100,7 @@
         data: { 
           displayjsonld: {}
         }
-					})
+      })
 
     </script>
   </body>
